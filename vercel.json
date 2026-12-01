@@ -2,6 +2,55 @@
   "$schema": "https://openapi.vercel.sh/vercel.json",
   "routes": [
     {
+      "src": "^/links/?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://muse.ai/s/enlaces-esp32-tools-sd6uxg9xlevim/ip_fZUMx58CVGtDtcg4znzRe1DcwUqpYRgUozSHP-XM"
+      }
+    },
+    {
+      "src": "^/links/rfkill-devkit/?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://muse.ai/s/enlaces-rf-kill-devkit-xtxk6uxg9xpwfbxd/0a2xsrND_wO2_KXMt-_LK_--GhLcRn1mL3RHB-pDdrQ"
+      }
+    },
+    {
+      "src": "^/links/rfkill-c3/?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://muse.ai/s/enlaces-rf-kill-c3-od6uxg9xnxwl7xa/qTzmBkF8WXBo5IqXgFVoltnAtqifzBRY7Kqio9_lrnc"
+      }
+    },
+    {
+      "src": "^/links/bwifikill-bw16/?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://muse.ai/s/enlaces-bwifikill-bw16-xcr6uxg9xoojqs/urDbS6NIBincwzGE_pprBhJjopfiCcqHGQjL8ibmSQI"
+      }
+    },
+    {
+      "src": "^/links/bwifikill-v4/?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://muse.ai/s/enlaces-bwifikill-v4-0-xoxk6uxg9xsxu2ta/nmY4hri7zLtkTARzD566TJzMNBlmAxZt62cjaKBo5Qg"
+      }
+    },
+    {
+      "src": "^/links/cyberdeck/?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://muse.ai/s/enlaces-cyberdeck-mini-v2-xlxk6uxg9xuxvxuxq5/yHkNk6TeU7Li3J_O4KtxEKRV6EuAgWz3-MjVcDqR1do"
+      }
+    },
+    {
+      "src": "^/links/tools-pro/?$",
+      "status": 308,
+      "headers": {
+        "Location": "https://muse.ai/s/enlaces-esp32-tools-pro-v3-ur6uxg9xtxnx04xu/sSjhY7X0_pZDoutmt755aJh6jOtfvqSl_nZbKDAvmQw"
+      }
+    },
+    {
       "src": "^/assets/mascot-esp32-tools-v2\\.png$",
       "status": 308,
       "headers": {
