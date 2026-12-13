@@ -68,7 +68,7 @@
     "status": "Experimental",
     "flasher_url": "",
     "github_url": "https://github.com/pepeangell5/BWifiKill-BW16-5Ghz",
-    "updated_at": "2026-12-09T05:07:40Z",
+    "updated_at": "2026-12-13T18:52:34Z",
     "source": "manual"
   },
   {
@@ -84,7 +84,7 @@
     "status": "Experimental",
     "flasher_url": "https://pepeangell5.github.io/BWifiKill-ESP32/",
     "github_url": "https://github.com/pepeangell5/BWifiKill-ESP32",
-    "updated_at": "2026-12-07T14:47:08Z",
+    "updated_at": "2026-12-13T13:55:12Z",
     "source": "manual"
   },
   {
@@ -98,7 +98,7 @@
     "status": "Web flasher",
     "flasher_url": "https://pepeangell5.github.io/CYBERDECK-MINI-ESP32-V2/",
     "github_url": "https://github.com/pepeangell5/CYBERDECK-MINI-ESP32-V2",
-    "updated_at": "2026-12-10T12:09:01Z",
+    "updated_at": "2026-12-13T17:24:41Z",
     "source": "auto"
   },
   {
