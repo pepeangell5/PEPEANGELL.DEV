@@ -176,7 +176,7 @@
         "name": "firmware-merged.bin",
         "url": "https://github.com/pepeangell5/ESP32-TOOLS-PRO-480x320-V2.0/releases/download/v2.0/firmware-merged.bin",
         "size": 2155568,
-        "download_count": 137
+        "download_count": 138
       },
       {
         "name": "firmware.bin",
@@ -484,7 +484,7 @@
         "name": "firmware-merged.bin",
         "url": "https://github.com/pepeangell5/ESP32-TOOLS/releases/download/esp32-tools/firmware-merged.bin",
         "size": 1961040,
-        "download_count": 21
+        "download_count": 23
       }
     ],
     "zip_url": "https://github.com/pepeangell5/ESP32-TOOLS/archive/refs/heads/main.zip",
@@ -523,7 +523,7 @@
         "name": "bootloader.bin",
         "url": "https://github.com/pepeangell5/RF-KILL/releases/download/rf-kill/bootloader.bin",
         "size": 13216,
-        "download_count": 7
+        "download_count": 8
       },
       {
         "name": "firmware.bin",
