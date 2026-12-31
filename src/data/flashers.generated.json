@@ -68,7 +68,7 @@
     "status": "Experimental",
     "flasher_url": "",
     "github_url": "https://github.com/pepeangell5/BWifiKill-BW16-5Ghz",
-    "updated_at": "2026-12-17T18:26:58Z",
+    "updated_at": "2026-12-31T18:30:06Z",
     "source": "manual"
   },
   {
@@ -88,22 +88,6 @@
     "source": "manual"
   },
   {
-    "name": "BWifiKill CARDPUTER ADV",
-    "slug": "bwifikill-cardputer-adv",
-    "board": "M5Stack Cardputer",
-    "display": "M5Stack Cardputer integrated display",
-    "modules": [
-      "WiFi",
-      "M5Stack",
-      "Cardputer"
-    ],
-    "status": "Web flasher",
-    "flasher_url": "https://pepeangell5.github.io/BWifiKill-CARDPUTER-ADV/",
-    "github_url": "https://github.com/pepeangell5/BWifiKill-CARDPUTER-ADV",
-    "updated_at": "2026-12-31T05:21:48Z",
-    "source": "auto"
-  },
-  {
     "name": "RF KILL ESP32 DEVKIT",
     "slug": "rf-kill-esp32-devkit",
     "board": "ESP32 compatible",
@@ -118,7 +102,23 @@
     "status": "Web flasher",
     "flasher_url": "https://pepeangell5.github.io/RF-KILL-ESP32-DEVKIT/",
     "github_url": "https://github.com/pepeangell5/RF-KILL-ESP32-DEVKIT",
-    "updated_at": "2026-12-29T22:09:33Z",
+    "updated_at": "2026-12-31T14:58:21Z",
+    "source": "auto"
+  },
+  {
+    "name": "BWifiKill CARDPUTER ADV",
+    "slug": "bwifikill-cardputer-adv",
+    "board": "M5Stack Cardputer",
+    "display": "M5Stack Cardputer integrated display",
+    "modules": [
+      "WiFi",
+      "M5Stack",
+      "Cardputer"
+    ],
+    "status": "Web flasher",
+    "flasher_url": "https://pepeangell5.github.io/BWifiKill-CARDPUTER-ADV/",
+    "github_url": "https://github.com/pepeangell5/BWifiKill-CARDPUTER-ADV",
+    "updated_at": "2026-12-31T05:21:48Z",
     "source": "auto"
   },
   {
